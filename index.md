@@ -1,0 +1,1 @@
+# just build .venv and run : pip install -r requirements.txt
